@@ -1,0 +1,8 @@
+/* Optional AURA-inspired Firefox chrome customization.
+ * Not loaded or modified automatically. Manual installation and maintenance are required.
+ * Firefox may change or remove support for these selectors.
+ */
+:root { --aura-accent: #9b8cff; }
+#TabsToolbar { padding-block: 2px; }
+.tabbrowser-tab { min-height: 32px; }
+#nav-bar { border: 0 !important; }

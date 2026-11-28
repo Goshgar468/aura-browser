@@ -1,0 +1,4 @@
+*,*::before,*::after { box-sizing: border-box; }
+html,body { width:100%; min-height:100%; }
+body { margin:0; }
+button,input { font:inherit; }

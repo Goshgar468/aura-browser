@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "AURA Browser",
+  "version": "0.1.0",
+  "description": "Your Browser. Your Rules.",
+  "chrome_url_overrides": { "newtab": "apps/newtab/index.html" },
+  "permissions": ["storage"],
+  "optional_permissions": ["bookmarks", "history"],
+  "commands": {
+    "open-aura-search": { "suggested_key": { "default": "Alt+Shift+A" }, "description": "Open floating search" }
+  },
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "AURA Browser", "default_popup": "apps/settings/index.html" },
+  "icons": { "16": "assets/icons/aura-16.png", "32": "assets/icons/aura-32.png", "48": "assets/icons/aura-48.png", "128": "assets/icons/aura-128.png" }
+}

@@ -1,0 +1,12 @@
+:root {
+  --aura-background: #101114;
+  --aura-surface: #191a20;
+  --aura-accent: #9b8cff;
+  --aura-text: #f4f4f5;
+  --aura-muted: #92939e;
+  --aura-border: rgba(255,255,255,.09);
+  --aura-radius: 14px;
+  --aura-blur: 18px;
+  --aura-shadow: .4;
+  --aura-font-size: 16px;
+}

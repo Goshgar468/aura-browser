@@ -1,0 +1,2 @@
+a { color:inherit; }
+:focus-visible { outline:3px solid var(--aura-accent); outline-offset:3px; }
